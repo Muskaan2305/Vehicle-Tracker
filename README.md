@@ -1,4 +1,4 @@
-Vehicle Tracker 
+Vehicle Tracker: 
 A real-time campus bus tracking Android application built for Banasthali Vidyapith. The app allows students to track live bus locations on a map and enables drivers to share their GPS location in real time.
 
 Features:
@@ -9,19 +9,9 @@ Smooth location tracking with Fused Location Provider API
 Clean and simple UI for both driver and student roles
 
 
-Tech Stack
-ComponentTechnologyLanguageKotlinIDEAndroid StudioDatabaseFirebase FirestoreMapsGoogle Maps SDKLocationFused Location Provider API
+Tech Stack:
+Component Technology Language Kotlin IDE Android Studio Database Firebase Firestore Maps Google Maps SDK LocationFused Location Provider API
 
-Project Structure
-BusTrackingPassenger/
-├── app/
-│   ├── src/
-│   │   └── main/
-│   │       ├── java/         # Kotlin source files (Activities)
-│   │       ├── res/          # Layouts, drawables, values
-│   │       └── AndroidManifest.xml
-├── build. gradle.kts
-└── settings.gradle.kts
 
-About
+About:
 Developed as a B.Tech third-year project at Banasthali Vidyapith, Rajasthan.
