@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "143148260688",
+    "firebase_url": "https://meta-tracking-app-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "meta-tracking-app",
+    "storage_bucket": "meta-tracking-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:143148260688:android:f7dfb77018173ad2a4a055",
+        "android_client_info": {
+          "package_name": "com.example.bustracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBB9st3CQfBEhub9-_DULjVgt0T2BHjAJU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:143148260688:android:daa84dba1644bf2fa4a055",
+        "android_client_info": {
+          "package_name": "com.example.bustrackingpassenger"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBB9st3CQfBEhub9-_DULjVgt0T2BHjAJU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:143148260688:android:ab92d64fa25e7c13a4a055",
+        "android_client_info": {
+          "package_name": "com.example.bustrackker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBB9st3CQfBEhub9-_DULjVgt0T2BHjAJU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
